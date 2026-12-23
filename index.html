@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080b16">
+  <meta name="description" content="Personal portfolio of an Electronics and Telecommunication Engineering student.">
+  <title>Samar Bhagat | Personal Portfolio</title>
+  <style>
+    :root{--bg:#080b16;--panel:#101629;--panel2:#141d34;--text:#eef3ff;--muted:#a5b0c9;--blue:#63a7ff;--cyan:#65f0e0;--line:rgba(255,255,255,.11);--shadow:0 18px 60px rgba(0,0,0,.28)}
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth;scroll-padding-top:82px}
+    body{font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:radial-gradient(ellipse at 15% 0%,rgba(42,93,185,.18),transparent 36%),radial-gradient(ellipse at 90% 30%,rgba(29,181,178,.10),transparent 30%),var(--bg);color:var(--text);line-height:1.65;overflow-x:hidden}
+    a{color:inherit;text-decoration:none}
+    button{font:inherit}
+    .container{width:min(1120px,92%);margin:auto}
+    .nav-wrap{position:sticky;top:0;z-index:50;background:rgba(8,11,22,.78);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
+    nav{min-height:70px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{font-weight:850;letter-spacing:-.04em;font-size:1.15rem}.brand span{color:var(--cyan)}
+    .nav-links{display:flex;align-items:center;gap:22px;color:var(--muted);font-size:.92rem}
+    .nav-links a:hover,.nav-links a.active{color:var(--cyan)}
+    .menu-btn{display:none;border:1px solid var(--line);background:var(--panel);color:var(--text);padding:8px 12px;border-radius:10px}
+    .hero{min-height:calc(100svh - 70px);display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:48px;padding-top:64px;padding-bottom:72px}
+    .eyebrow{display:inline-flex;align-items:center;gap:9px;color:var(--cyan);border:1px solid rgba(101,240,224,.25);background:rgba(101,240,224,.07);border-radius:999px;padding:7px 13px;font-size:.82rem;font-weight:650}
+    .dot{height:8px;width:8px;background:var(--cyan);border-radius:50%;box-shadow:0 0 14px var(--cyan)}
+    h1{font-size:clamp(2.7rem,7vw,5.2rem);line-height:1.04;letter-spacing:-.065em;margin:22px 0}
+    .gradient{background:linear-gradient(100deg,var(--blue),var(--cyan));color:transparent;background-clip:text;-webkit-background-clip:text}
+    .hero p{color:var(--muted);font-size:1.08rem;max-width:610px}
+    .actions{display:flex;flex-wrap:wrap;gap:13px;margin-top:28px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:12px 18px;border-radius:13px;border:1px solid var(--line);font-weight:700;transition:transform .2s,border-color .2s,background .2s}
+    .btn:hover{transform:translateY(-3px);border-color:rgba(101,240,224,.55)}
+    .btn.primary{color:#07121c;background:linear-gradient(110deg,var(--blue),var(--cyan));border:0}
+    .hero-visual{display:grid;place-items:center;position:relative;min-height:390px}
+    .orbit{width:min(340px,80vw);aspect-ratio:1;border-radius:50%;display:grid;place-items:center;border:1px solid rgba(99,167,255,.27);box-shadow:0 0 0 24px rgba(99,167,255,.035),0 0 0 48px rgba(101,240,224,.025);animation:float 6s ease-in-out infinite;position:relative}
+    .orbit:before,.orbit:after{content:"";position:absolute;border-radius:50%;border:1px dashed rgba(101,240,224,.3);inset:20px;animation:spin 28s linear infinite}
+    .orbit:after{inset:-17px;border-color:rgba(99,167,255,.2);animation-direction:reverse}
+    .avatar{width:72%;aspect-ratio:1;border-radius:50%;display:grid;place-items:center;text-align:center;background:linear-gradient(145deg,#1e3158,#0e182b);border:2px solid rgba(101,240,224,.48);box-shadow:0 0 55px rgba(99,167,255,.17);overflow:hidden}
+    .avatar .initials{font-size:clamp(3.8rem,10vw,6rem);font-weight:900;letter-spacing:-.08em;background:linear-gradient(120deg,#fff,var(--cyan));background-clip:text;color:transparent}
+    .avatar small{display:block;color:var(--muted);font-size:.78rem;letter-spacing:.08em;text-transform:uppercase}
+    .float-card{position:absolute;background:rgba(16,22,41,.92);border:1px solid var(--line);padding:11px 14px;border-radius:14px;box-shadow:var(--shadow);font-size:.88rem;animation:float 5s ease-in-out infinite}
+    .float-card strong{display:block}.float-card span{color:var(--muted);font-size:.78rem}
+    .fc1{top:11%;left:-2%}.fc2{right:-2%;bottom:13%;animation-delay:-2s}
+    section{padding:88px 0}
+    .section-head{margin-bottom:32px;max-width:720px}
+    .kicker{color:var(--cyan);text-transform:uppercase;letter-spacing:.17em;font-size:.76rem;font-weight:800}
+    h2{font-size:clamp(2rem,4.5vw,3.2rem);letter-spacing:-.05em;line-height:1.15;margin:8px 0 12px}
+    .section-head p,.muted{color:var(--muted)}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .card{padding:24px;border-radius:20px;border:1px solid var(--line);background:linear-gradient(145deg,rgba(20,29,52,.88),rgba(12,17,32,.9));box-shadow:var(--shadow);transition:transform .25s,border-color .25s}
+    .card:hover{transform:translateY(-6px);border-color:rgba(101,240,224,.4)}
+    .icon{height:44px;width:44px;border-radius:13px;display:grid;place-items:center;background:rgba(99,167,255,.12);color:var(--cyan);font-size:1.3rem;margin-bottom:16px}
+    .card h3{font-size:1.12rem;margin-bottom:8px}.card p{font-size:.94rem;color:var(--muted)}
+    .tag-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+    .tag{border:1px solid var(--line);background:rgba(255,255,255,.035);padding:5px 10px;border-radius:999px;font-size:.77rem;color:#d5e2fa}
+    .about-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:22px}
+    .info-list{display:grid;gap:12px;margin-top:17px}
+    .info-item{display:flex;justify-content:space-between;gap:16px;border-bottom:1px solid var(--line);padding-bottom:10px;font-size:.93rem}
+    .info-item span:first-child{color:var(--muted)}
+    .project-top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:15px}
+    .project-top .icon{margin:0;flex-shrink:0}
+    .status{font-size:.72rem;color:var(--cyan);border:1px solid rgba(101,240,224,.22);padding:4px 8px;border-radius:999px}
+    .timeline{border-left:1px solid rgba(101,240,224,.3);margin-left:8px;padding-left:24px;display:grid;gap:22px}
+    .timeline-item{position:relative}.timeline-item:before{content:"";position:absolute;left:-30px;top:7px;width:10px;height:10px;border-radius:50%;background:var(--cyan);box-shadow:0 0 14px rgba(101,240,224,.5)}
+    .timeline-item h3{margin-bottom:4px}.timeline-item p{color:var(--muted);font-size:.94rem}
+    .contact-box{display:grid;grid-template-columns:1fr auto;gap:24px;align-items:center;padding:32px;border-radius:24px;border:1px solid rgba(101,240,224,.22);background:linear-gradient(120deg,rgba(29,62,103,.45),rgba(13,32,43,.55))}
+    .socials{display:flex;flex-wrap:wrap;gap:10px;margin-top:17px}
+    .socials a{color:var(--muted);border:1px solid var(--line);padding:8px 12px;border-radius:10px;font-size:.88rem}
+    .socials a:hover{color:var(--cyan);border-color:var(--cyan)}
+    footer{padding:26px 0 36px;border-top:1px solid var(--line);color:var(--muted);font-size:.85rem}
+    .footer-inner{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+    .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+    .reveal.visible{opacity:1;transform:translateY(0)}
+    @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+    @keyframes spin{to{transform:rotate(360deg)}}
+    @media(max-width:800px){.hero{grid-template-columns:1fr;text-align:center;gap:22px;padding-top:55px}.hero p{margin:auto}.actions{justify-content:center}.hero-visual{min-height:350px;order:-1}.orbit{width:250px}.fc1{left:3%}.fc2{right:3%}.grid{grid-template-columns:repeat(2,1fr)}.about-grid{grid-template-columns:1fr}.contact-box{grid-template-columns:1fr}.nav-links{gap:14px}}
+    @media(max-width:600px){nav{min-height:64px}.menu-btn{display:block}.nav-links{display:none;position:absolute;left:4%;right:4%;top:64px;flex-direction:column;align-items:stretch;padding:14px;background:#101629;border:1px solid var(--line);border-radius:15px;box-shadow:var(--shadow)}.nav-links.open{display:flex}.nav-links a{padding:8px 10px}.hero{min-height:auto;padding-top:42px;padding-bottom:40px}.hero-visual{min-height:300px}.orbit{width:210px}.float-card{font-size:.78rem;padding:9px 11px}.fc1{top:8%;left:0}.fc2{right:0;bottom:8%}section{padding:62px 0}.grid{grid-template-columns:1fr}.card{padding:21px}.contact-box{padding:23px}.info-item{font-size:.86rem}}
+    @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;scroll-behavior:auto!important;transition:none!important}.reveal{opacity:1;transform:none}}
+  </style>
+</head>
+<body>
+  <div class="nav-wrap">
+    <nav class="container">
+      <a class="brand" href="#home">Samar<span>.</span></a>
+      <button class="menu-btn" id="menuBtn" aria-label="Open navigation" aria-expanded="false">☰ Menu</button>
+      <div class="nav-links" id="navLinks">
+        <a href="#home">Home</a><a href="#about">About</a><a href="#education">Education</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </div>
+
+  <main>
+    <header class="hero container" id="home">
+      <div class="hero-copy reveal">
+        <span class="eyebrow"><span class="dot"></span> Engineering Student · Portfolio</span>
+        <h1>Hi, I'm<br><span class="gradient">Samar Bhagat.</span></h1>
+        <p>First-year Electronics and Telecommunication Engineering student who enjoys exploring electronics, coding, and building practical projects. This is my learning journey — more updates coming soon.</p>
+        <div class="actions">
+          <a class="btn primary" href="#projects">Explore My Projects ↗</a>
+          <a class="btn" href="#contact">Get in Touch</a>
+        </div>
+      </div>
+      <div class="hero-visual reveal" aria-label="Profile photo placeholder">
+        <div class="orbit"><div class="avatar"><div><div class="initials">SB</div><small>Profile photo placeholder</small></div></div></div>
+        <div class="float-card fc1"><strong>⚡ Electronics</strong><span>Learn · Build · Improve</span></div>
+        <div class="float-card fc2"><strong>💻 Project Builder</strong><span>Ideas into prototypes</span></div>
+      </div>
+    </header>
+
+    <section id="about">
+      <div class="container">
+        <div class="section-head reveal"><span class="kicker">About me</span><h2>Curious mind. <span class="gradient">Practical learner.</span></h2><p>I'm developing my technical knowledge step by step through coursework, hands-on projects, and self-learning.</p></div>
+        <div class="about-grid">
+          <article class="card reveal"><div class="icon">👋</div><h3>A little about me</h3><p>I’m an engineering student interested in electronics, embedded systems, and technology that solves everyday problems. I like learning by building and documenting what I discover.</p><div class="tag-row"><span class="tag">Curiosity</span><span class="tag">Consistency</span><span class="tag">Problem solving</span></div></article>
+          <article class="card reveal"><div class="icon">🧭</div><h3>Quick profile</h3><div class="info-list"><div class="info-item"><span>Name</span><strong>Samar Bhagat</strong></div><div class="info-item"><span>Education</span><strong>Engineering · First Year</strong></div><div class="info-item"><span>Branch</span><strong>Electronics / ENTC</strong></div><div class="info-item"><span>College</span><strong>NMIET, Talegaon</strong></div><div class="info-item"><span>Currently learning</span><strong>Electronics & coding</strong></div></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="education">
+      <div class="container">
+        <div class="section-head reveal"><span class="kicker">Education</span><h2>My learning <span class="gradient">journey.</span></h2><p>A simple timeline that you can update as you progress.</p></div>
+        <article class="card reveal"><div class="timeline"><div class="timeline-item"><h3>Engineering — First Year</h3><p>NMIET, Talegaon · Electronics / ENTC</p><p>Building a foundation in mathematics, programming, basic electronics, and engineering problem-solving.</p></div><div class="timeline-item"><h3>Next milestone</h3><p>Add certifications, workshops, internships, achievements, and academic milestones here when ready.</p></div></div></article>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="container">
+        <div class="section-head reveal"><span class="kicker">Featured work</span><h2>Projects I'm <span class="gradient">building.</span></h2><p>Hands-on projects that connect code, sensors, and real-world applications.</p></div>
+        <div class="grid">
+          <article class="card reveal"><div class="project-top"><div class="icon">🪪</div><span class="status">In progress</span></div><h3>RFID Attendance System</h3><p>An RFID-based attendance project using ESP32 and RC522, with a web interface concept for viewing student attendance.</p><div class="tag-row"><span class="tag">ESP32</span><span class="tag">RC522</span><span class="tag">Firebase planned</span></div></article>
+          <article class="card reveal"><div class="project-top"><div class="icon">💧</div><span class="status">Prototype</span></div><h3>Water Level Measurement</h3><p>An Arduino-based model designed to measure water level with an ultrasonic sensor and display readings on an I²C display.</p><div class="tag-row"><span class="tag">Arduino Uno</span><span class="tag">Ultrasonic sensor</span><span class="tag">I²C LCD</span></div></article>
+          <article class="card reveal"><div class="project-top"><div class="icon">🤖</div><span class="status">Idea stage</span></div><h3>Robotics & Engineering Maths</h3><p>Exploring how concepts such as Jacobian matrices and optimization can support simple robotics and engineering models.</p><div class="tag-row"><span class="tag">Mathematics</span><span class="tag">Robotics</span><span class="tag">Research</span></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="container">
+        <div class="section-head reveal"><span class="kicker">Skills</span><h2>Things I'm <span class="gradient">exploring.</span></h2><p>This section is intentionally editable. Add only skills you have actually practised.</p></div>
+        <div class="grid">
+          <article class="card reveal"><div class="icon">🔌</div><h3>Electronics</h3><p>Basic circuits, sensors, microcontrollers, and prototyping.</p><div class="tag-row"><span class="tag">Arduino</span><span class="tag">ESP32</span><span class="tag">Sensors</span></div></article>
+          <article class="card reveal"><div class="icon">⌨️</div><h3>Programming & Web</h3><p>Learning to write code and build simple web pages for projects.</p><div class="tag-row"><span class="tag">C basics</span><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript basics</span></div></article>
+          <article class="card reveal"><div class="icon">🧠</div><h3>Engineering mindset</h3><p>Breaking a problem into steps, testing ideas, and improving through practice.</p><div class="tag-row"><span class="tag">Problem solving</span><span class="tag">Documentation</span><span class="tag">Teamwork</span></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="career">
+      <div class="container">
+        <div class="section-head reveal"><span class="kicker">Future goals</span><h2>My next <span class="gradient">chapter.</span></h2><p>Career details will be added later, once I decide which goals and achievements I want to share publicly.</p></div>
+        <article class="card reveal"><div class="icon">🚀</div><h3>Currently focused on</h3><p>Strengthening my engineering fundamentals, completing practical projects, improving communication, and building a strong portfolio. Specific career plans will be updated here later.</p></article>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container">
+        <div class="contact-box reveal">
+          <div><span class="kicker">Contact</span><h2>Let's connect.</h2><p class="muted">Have a project idea or want to collaborate? Add your public contact and profile links below.</p><div class="socials"><a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="mailto:your.email@example.com">Email ↗</a></div></div>
+          <a class="btn primary" href="#home">Back to top ↑</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer><div class="container footer-inner"><span>© <span id="year"></span> Samar Bhagat · Personal Portfolio</span><span>Designed with curiosity & code ✦</span></div></footer>
+  <script>
+    const menuBtn = document.getElementById('menuBtn');
+    const navLinks = document.getElementById('navLinks');
+    menuBtn.addEventListener('click', () => {
+      const open = navLinks.classList.toggle('open');
+      menuBtn.setAttribute('aria-expanded', String(open));
+      menuBtn.textContent = open ? '✕ Close' : '☰ Menu';
+    });
+    document.querySelectorAll('.nav-links a').forEach(link => link.addEventListener('click', () => {
+      navLinks.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded', 'false');
+      menuBtn.textContent = '☰ Menu';
+    }));
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, {threshold: 0.12});
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+    const sections = [...document.querySelectorAll('main section, header.hero')];
+    const navAnchors = [...document.querySelectorAll('.nav-links a')];
+    const activeObserver = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          navAnchors.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + entry.target.id));
+        }
+      });
+    }, {rootMargin: '-35% 0px -55% 0px'});
+    sections.forEach(section => activeObserver.observe(section));
+  </script>
+</body>
+</html>
